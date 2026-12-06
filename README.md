@@ -8,6 +8,12 @@ This project was built as my final capstone project for **CS50x**. While it may 
 
 ---
 
+## 🎬 Video Demo
+
+Watch the project walkthrough on YouTube: **[StudyHUB Demo](https://youtu.be/BAnCgUBDiQI)**
+
+---
+
 ## 💡 What Can You Do in StudyHUB?
 
 Here is a quick walkthrough of how you can use the app:
